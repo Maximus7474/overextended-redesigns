@@ -70,5 +70,23 @@ export default {
 				"/redesigns/ox_target/jaramiyo-target-redesign/image_3.webp",
 			],
 		},
+		{
+			id: "starscripts-target-redesign",
+			name: "Multi-Style ox target redesign",
+			screenshot: "/redesigns/ox_target/starscripts-target-redesign/main_screenshot.webp",
+			description: "The third-eye reticle reimagined as a little rose that blooms on lock-on, with cacao option cards",
+			features: [
+				"Fresh, Modern ox target",
+				"12 unique designs",
+				"In-Game Design Editor",
+				"Smooth Animations",
+			],
+			requirements: ["ox_lib"],
+			installationGuide: [
+				"Clone / Download and rename the folder to ox_target, then ensure it",
+			],
+			githubUrl: "https://github.com/Star-Scripts-FiveM/ox_target-redesign",
+			gallery: [],
+		},
 	]
 } satisfies Resource;
