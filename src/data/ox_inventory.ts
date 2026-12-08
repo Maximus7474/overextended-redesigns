@@ -282,5 +282,30 @@ export default {
 				"/redesigns/ox_inventory/schirow-inventory-redesign/toolbar.webp",
 			],
 		},
+		{
+			id: "xenzhe-inventory-redesign",
+			name: "ox_inventory · Xenzhe edit",
+			screenshot: "/redesigns/ox_inventory/xenzhe-inventory-redesign/showcase.webp",
+			description: "A redesign focused on feel: compact, right-sided layout, drag-to-give and drag-to-drop straight into the world, and item rarity.",
+			features: [
+				"Ride side layout",
+				"Drag to give",
+				"Improved context menu",
+				"Rarity",
+			],
+			requirements: [
+				"Default requirements for ox_inventory",
+			],
+			installationGuide: [
+				"Clone the repository from GitHub or Download latest release",
+				"If cloning the repository, build the ui using Bun",
+				"Configure the accent, world giving using convars listed in the readme",
+				"Full instructions in the README"
+			],
+			githubUrl: "https://github.com/xenzhe/ox_inventory",
+			gallery: [
+				"/redesigns/ox_inventory/xenzhe-inventory-redesign/drag-to-give.gif",
+			],
+		},
 	]
 } satisfies Resource;
