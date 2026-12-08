@@ -228,5 +228,33 @@ export default {
 				"/redesigns/ox_inventory/ddainusshaa-inventory-redesign/main_screenshot.webp",
 			],
 		},
+		{
+			id: "studioatleast-inventory-redesign",
+			name: "Three Column Inventory",
+			screenshot: "/redesigns/ox_inventory/studioatleast-inventory-redesign/thumbnail.webp",
+			description: "A overhaul of the inventory with modern styling & clothing slots",
+			features: [
+				"Tarkov (Grid) Style",
+				"Crafting & Health tabs",
+				"Item Rarity",
+				"Clothing as Items",
+			],
+			requirements: [
+				"Default requirements for ox_inventory",
+				"qbx_medical (optional)",
+			],
+			installationGuide: [
+				"Clone the repository from GitHub or Download latest release",
+				"Make sure the items used by the default config exist in data/items.lua",
+				"Set the backpack prop models in data/utility.lua to props your server streams.",
+				"Full instructions in the README"
+			],
+			githubUrl: "https://github.com/STUDIO-ATLEAST/ox_inventory",
+			gallery: [
+				"/redesigns/ox_inventory/studioatleast-inventory-redesign/crafting.webp",
+				"/redesigns/ox_inventory/studioatleast-inventory-redesign/crafting-station.webp",
+				"/redesigns/ox_inventory/studioatleast-inventory-redesign/health.webp",
+			],
+		},
 	]
 } satisfies Resource;
