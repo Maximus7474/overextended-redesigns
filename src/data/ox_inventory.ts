@@ -256,5 +256,31 @@ export default {
 				"/redesigns/ox_inventory/studioatleast-inventory-redesign/health.webp",
 			],
 		},
+		{
+			id: "schirow-inventory-redesign",
+			name: "Inventory with backpack system",
+			screenshot: "/redesigns/ox_inventory/schirow-inventory-redesign/banner.webp",
+			description: "A overhaul of the inventory with modern styling & clothing slots",
+			features: [
+				"Backpack system",
+				"Toolbar",
+				"Configurable colour",
+			],
+			requirements: [
+				"Default requirements for ox_inventory",
+			],
+			installationGuide: [
+				"Clone the repository from GitHub or Download latest release",
+				"Add the two backpack items to your items.lua",
+				"Configure the theme and backpacks in data/theme.lua and data/backpacks.lua",
+				"Full instructions in the README"
+			],
+			githubUrl: "https://github.com/schirow/ox_inventory-redesign",
+			gallery: [
+				"/redesigns/ox_inventory/schirow-inventory-redesign/ingame.webp",
+				"/redesigns/ox_inventory/schirow-inventory-redesign/bags.webp",
+				"/redesigns/ox_inventory/schirow-inventory-redesign/toolbar.webp",
+			],
+		},
 	]
 } satisfies Resource;
