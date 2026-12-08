@@ -307,5 +307,30 @@ export default {
 				"/redesigns/ox_inventory/xenzhe-inventory-redesign/drag-to-give.gif",
 			],
 		},
+		{
+			id: "limescripts-inventory-rework",
+			name: "Inventory Rework by Lime Scripts",
+			screenshot: "/redesigns/ox_inventory/limescripts-inventory-rework/main_screenshot.webp",
+			description: "A redesign focused on feel: compact, right-sided layout, drag-to-give and drag-to-drop straight into the world, and item rarity.",
+			features: [
+				"Ride side layout",
+				"Drag to give",
+				"Improved context menu",
+				"Rarity",
+			],
+			requirements: [
+				"Default requirements for ox_inventory",
+			],
+			installationGuide: [
+				"Clone the repository from GitHub",
+				"Build the ui using Bun",
+				"Configure the accent, world giving using convars listed in the readme",
+				"Full instructions in the README"
+			],
+			githubUrl: "https://github.com/Squidward97/ox_inventory-Lime-Scripts-Rework",
+			gallery: [
+				"/redesigns/ox_inventory/limescripts-inventory-rework/image_1.webp",
+			],
+		},
 	]
 } satisfies Resource;
